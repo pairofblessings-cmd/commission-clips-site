@@ -1,11 +1,11 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Commission Clips — your sermon, seen all week</title>
-<meta name="description" content="Commission Clips finds the complete teaching moments in your sermon and turns them into captioned Shorts. 14-day free trial, no card.">
+<title>Commission Clips — turn your sermon into social posts</title>
+<meta name="description" content="Commission Clips turns the strongest points of your sermon into captioned videos for YouTube, TikTok, Instagram and Facebook. 14-day free trial on Windows, no card.">
 <link rel="canonical" href="https://commissionclips.com/">
 <link rel="icon" href="img/logo-ink.svg" type="image/svg+xml"><link rel="icon" href="img/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Commission Clips">
-<meta property="og:title" content="Commission Clips — your sermon, seen all week"><meta property="og:description" content="Commission Clips finds the complete teaching moments in your sermon and turns them into captioned Shorts. 14-day free trial, no card.">
+<meta property="og:title" content="Commission Clips — turn your sermon into social posts"><meta property="og:description" content="Commission Clips turns the strongest points of your sermon into captioned videos for YouTube, TikTok, Instagram and Facebook. 14-day free trial on Windows, no card.">
 <meta property="og:url" content="https://commissionclips.com/"><meta property="og:image" content="https://commissionclips.com/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#f3f2ee" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0b0b0c" media="(prefers-color-scheme: dark)">
@@ -153,6 +153,11 @@
 .ins-chart { position: relative; margin-top: 18px; padding-top: 24px; }
 .ins-scope { font-weight: 400; color: var(--muted); }
 #analytics-demo { scroll-margin-top: 96px; }
+/* Analytics pins in place while you scroll past it, and the screen grows into view so it can't be skipped. */
+.ins-pin { margin-top: 32px; }
+.ins-pin .insights { margin-top: 0; }
+.ins-pin.on .insights { position: sticky; top: var(--top, 68px); }
+.ins-pin.on #analytics-demo { transform-origin: center center; will-change: scale; }
 [data-grow] { scale: var(--g-s, 1); transform-origin: center top; }
 .ins-bars button { transform: scaleY(var(--grow, 1)); transform-origin: bottom; }
 .ins-bars { height: 120px; display: grid; grid-template-columns: repeat(var(--n, 7), minmax(0, 1fr)); gap: var(--g, 8px); align-items: end; border-bottom: 1px solid var(--line); }
@@ -517,17 +522,17 @@ button.mini[disabled] { cursor: default; background: var(--good); border-color: 
 <body>
 <header class="top"><div class="wrap">
   <a class="brand" href="index.html"><img src="img/logo-ink.svg" alt="">Commission Clips</a>
-  <nav aria-label="Main"><a href="#how">How it works</a><a href="#templates">Templates</a><a href="#numbers">Your numbers</a><a href="plans.html">Plans</a><a href="#faq">FAQ</a></nav>
+  <nav aria-label="Main"><a href="#how">How it works</a><a href="#templates">Templates</a><a href="#numbers">Time saved</a><a href="plans.html">Plans</a><a href="#faq">FAQ</a></nav>
   <div class="actions"><a class="btn accent sm" href="#download">Download</a></div>
 </div></header>
 
 <main>
 <section class="hero"><div class="wrap">
   <div>
-    <h1>Your sermon, <em>seen all week.</em></h1>
-    <p class="lead">Drop in your sermon. Get captioned Shorts of its complete points, ready to post.</p>
+    <h1>Turn your sermon into <em>social posts.</em></h1>
+    <p class="lead">Add Sunday's message. Commission Clips suggests its strongest points and turns them into captioned Shorts and Reels, ready to post. No editing skills needed.</p>
     <div class="ctas">
-      <a class="btn accent" href="#download">Test downloads</a>
+      <a class="btn accent" href="#download">Try it free</a>
       <a class="btn" href="#plans">See plans</a>
     </div>
     <div class="promises"><span>Local transcription</span><span>1080p export</span><span>No watermark</span></div>
@@ -547,7 +552,7 @@ button.mini[disabled] { cursor: default; background: var(--good); border-color: 
 </div></section>
 
 <section class="band" id="results"><div class="wrap">
-  <div class="head center"><h2>One sermon. A stack of Shorts.</h2><p>Three Shorts from one Sunday at No Excuses Ministries.</p></div>
+  <div class="head center"><h2>One sermon. A stack of social posts.</h2><p>Here are three from one Sunday at No Excuses Ministries. How many you get depends on your sermon.</p></div>
   <div class="result" data-grow=".95">
     <figure class="long">
       <div class="long-frame"><img src="img/sermon-long.jpg?v=1" alt="Pastor preaching at the No Excuses pulpit" loading="lazy"><span class="long-play" aria-hidden="true"></span><span class="long-time">57:07</span></div>
@@ -611,7 +616,7 @@ button.mini[disabled] { cursor: default; background: var(--good); border-color: 
 </div></section>
 
 <section class="band" id="compare"><div class="wrap">
-  <div class="head center"><h2>Skip the timeline.</h2><p>What one Short takes, by hand and with Commission Clips.</p></div>
+  <div class="head center"><h2>Skip the editing.</h2><p>What one Short takes, by hand and with Commission Clips.</p></div>
   <div class="cmp">
     <div class="cmp-col cmp-hand">
       <span class="cmp-label">By hand, after every sermon</span>
@@ -639,7 +644,7 @@ button.mini[disabled] { cursor: default; background: var(--good); border-color: 
 
 <section class="band hs" id="how" data-hs><div class="hs-sticky">
   <div class="wrap hs-top">
-    <div class="head"><h2>Pulpit to phone in three steps.</h2></div>
+    <div class="head"><h2>From the pulpit to people's phones in three steps.</h2></div>
     <ol class="hs-rail" aria-label="Steps"><li><a href="#how-1" data-rail>Add</a></li><li><a href="#how-2" data-rail>Approve</a></li><li><a href="#how-3" data-rail>Export</a></li></ol>
   </div>
   <div class="wrap hs-track">
@@ -752,13 +757,13 @@ button.mini[disabled] { cursor: default; background: var(--good); border-color: 
     <figure class="card fact" data-grow=".94"><b><span data-to="200">200</span> billion</b><span class="fact-viz week" aria-hidden="true"><i style="--j:0"></i><i style="--j:1"></i><i style="--j:2"></i><i style="--j:3"></i><i style="--j:4"></i><i style="--j:5"></i><i style="--j:6"></i></span><figcaption>YouTube Shorts views every day, across the whole platform.</figcaption><a href="https://blog.youtube/news-and-events/neal-mohan-cannes-2025/" target="_blank" rel="noopener">YouTube, June 2025</a></figure>
   </div>
   <p class="fineprint">Platform and survey figures, not a promise of views for any church.</p>
-  <div class="card insights">
+  <div class="ins-pin" id="ins-pin"><div class="card insights">
     <div class="ins-copy">
       <h3>See what reached people</h3>
       <ul class="ticks"><li>Views, likes, comments, shares</li><li>Each connected platform, or all together</li><li>Plan next week from what worked</li></ul>
       <p class="fineprint">YouTube today. Facebook and Instagram once Meta approves the connection. YouTube posting and analytics are in testing with Google: invited accounts only, and uploads are private.</p>
     </div>
-    <div class="ins-panel" id="analytics-demo" data-grow=".84" aria-label="Example of the Analytics screen with sample numbers">
+    <div class="ins-panel" id="analytics-demo" aria-label="Example of the Analytics screen with sample numbers">
       <div class="ins-top"><b>Analytics <span class="ins-scope">· YouTube</span></b>
         <div class="ins-range" role="radiogroup" aria-label="Date range"><button type="button" role="radio" aria-checked="true" data-days="7">7 days</button><button type="button" role="radio" aria-checked="false" data-days="28">28 days</button></div>
       </div>
@@ -768,7 +773,7 @@ button.mini[disabled] { cursor: default; background: var(--good); border-color: 
       <div class="ins-list"><span class="ins-label">Top Shorts</span><ol id="ins-shorts"></ol></div>
       <p class="ins-sample">Tap a total or a bar. Sample numbers for illustration, not a prediction.</p>
     </div>
-  </div>
+  </div></div>
 </div></section>
 
 <section class="band" id="numbers"><div class="wrap">
@@ -833,6 +838,7 @@ button.mini[disabled] { cursor: default; background: var(--good); border-color: 
 <section class="band" id="faq"><div class="wrap">
   <div class="head"><h2>Questions churches ask.</h2></div>
   <div class="faq">
+    <details><summary>What is a Short or a Reel?</summary><p>A short vertical video, usually a minute or less, that people watch on their phones. YouTube calls them Shorts. Instagram and Facebook call them Reels.</p></details>
     <details><summary>How does the free trial work?</summary><p>14 days, up to 10 finished Shorts, no card. Available in the Windows test build. Paid checkout is coming soon.</p></details>
     <details><summary>What counts as a finished Short?</summary><p>Only the final 1080p export. Uploads, drafts and previews never count.</p></details>
     <details><summary>Does it work with audio-only sermons?</summary><p>Yes. Use .mp3, .wav or .m4a with the Audio Message template.</p></details>
@@ -843,7 +849,7 @@ button.mini[disabled] { cursor: default; background: var(--good); border-color: 
 
 <section class="band" id="download"><div class="wrap">
   <div class="brand-band download-panel">
-    <h2>Download Commission Clips</h2>
+    <h2>Try Commission Clips free</h2>
     <div class="download-grid">
       <div>
         <a class="btn accent" href="https://github.com/pairofblessings-cmd/commission-clips/releases/download/v0.1.23/CommissionClips-0.1.23-Setup.exe" aria-describedby="windows-compat">Download for Windows</a>
@@ -872,7 +878,7 @@ button.mini[disabled] { cursor: default; background: var(--good); border-color: 
 
 <footer><div class="wrap">
   <a class="brand" href="index.html"><img src="img/logo-ink.svg" alt="">Commission Clips</a>
-  <span>© 2026 Commission Clips</span>
+  <span>© 2026 Commission Clips LLC</span>
   <nav aria-label="Footer"><a href="plans.html">Plans</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="https://github.com/pairofblessings-cmd/commission-clips/releases/tag/v0.1.14">Licenses &amp; source code</a></nav>
 </div></footer>
 <script>
@@ -1101,6 +1107,33 @@ if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: re
   if ("IntersectionObserver" in window) new IntersectionObserver(es => es.forEach(e => {
     seen = e.isIntersecting; if (seen) loop(); else clearTimeout(timer); })).observe(ph);
   else { seen = true; loop(); }
+})();
+// Analytics: the card stays pinned for one screen of scrolling while the panel grows, the bars rise and the
+// totals count up. A card taller than the screen pins with its bottom (the panel) in view. Off with "reduce motion".
+(() => {
+  const pin = document.getElementById("ins-pin"), panel = document.getElementById("analytics-demo");
+  if (!pin || !panel) return;
+  if (calm) { window.insGrow && window.insGrow(1); return; }
+  const card = pin.querySelector(".insights"), HDR = 68;
+  let dist = 0, top = HDR, queued = false;
+  // Three phases, one continuous growth: scrolling toward it (70% to 80%), pinned (to 95%, numbers count up),
+  // and scrolling on past it (to full size).
+  const clamp = v => Math.min(1, Math.max(0, v));
+  const frame = () => { queued = false;
+    const r = pin.getBoundingClientRect().top;
+    const near = clamp((innerHeight - r) / Math.max(1, innerHeight - top));
+    const p = clamp((top - r) / dist);
+    const after = clamp((top - r - dist) / (innerHeight * 0.6));
+    panel.style.scale = (0.7 + 0.1 * growEase(near) + 0.15 * growEase(p) + 0.05 * growEase(after)).toFixed(3);
+    window.insGrow && window.insGrow(0.25 + 0.75 * p); };
+  const setup = () => {
+    pin.classList.remove("on"); pin.style.height = "";
+    const h = card.offsetHeight, free = innerHeight - HDR;
+    top = h <= free - 16 ? HDR + Math.round((free - h) / 2) : innerHeight - h - 16;
+    dist = Math.round(Math.max(420, innerHeight * 0.9));
+    pin.style.setProperty("--top", `${top}px`); pin.style.height = `${h + dist}px`; pin.classList.add("on"); frame(); };
+  addEventListener("scroll", () => { if (!queued) { queued = true; requestAnimationFrame(frame); } }, { passive: true });
+  addEventListener("resize", setup); addEventListener("load", setup); setup();
 })();
 // Scroll-linked growth: each [data-grow] block scales from its value up to full size as it comes into view,
 // and back down on the way up. Off entirely with "reduce motion".
