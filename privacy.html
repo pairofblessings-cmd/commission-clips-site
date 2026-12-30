@@ -25,7 +25,7 @@
     <p class="page-desc">Effective December 30, 2026</p>
   </header>
 <div class="card summary"><p><strong>In short:</strong> Commission Clips is a desktop app that turns sermons into short videos on your own
-computer. Transcription and video editing happen locally. Windows 0.1.24 may use a personal OpenAI key configured on your computer to review transcript excerpts. Posting a video requires your action. We do not sell data or show ads. Some bundled tools can send diagnostic or usage metrics as described below.</p></div>
+computer. Transcription and video editing happen locally. If you agree, the Windows 0.1.27 beta sends parts of the transcript for an online AI check that helps pick complete Shorts. It does not send audio or video for that check. The older Windows 0.1.24 may use a personal OpenAI key configured on your computer instead. Posting a video requires your action. We do not sell data or show ads. Some bundled tools can send diagnostic or usage metrics as described below.</p></div>
 
 <h2>Who we are</h2>
 <p>Commission Clips is owned and operated by <strong>Commission Clips LLC</strong>, an Oklahoma limited
@@ -35,14 +35,18 @@ liability company ("we", "us"). Before December 7, 2026, Commission Clips was ru
 <p>When you email support, we receive your email address, your message and anything you attach. We use it only to help you and to keep a record of the request.</p>
 
 <h2>What stays on your computer</h2>
-<p>Sermon files, transcripts, projects, Shorts and exports are processed and stored on your computer. Commission Clips
+<p>Sermon files, transcripts, projects, Shorts and exports are stored on your computer. Transcription and video editing happen there too. Parts of the transcript are sent online only for the AI check described below. Commission Clips
 keeps its own error logs locally. The bundled tools listed below have separate diagnostic and usage data practices.</p>
 
 <h2>When the app connects to the internet</h2>
 <table><thead>
 <tr><th>When</th><th>Who it talks to</th><th>What is sent</th></tr></thead><tbody>
+<tr><td>Finding Shorts in the Windows 0.1.27 beta, after you agree</td><td>Commission Clips through Cloudflare, and OpenAI</td><td>The app shows a notice once. If you choose Continue, it sends suggested excerpts of the transcript, nearby sentences, sentence numbers and any suggested hook for review. Overlapping excerpts can cover much of a sermon. No audio or video is sent for this check. Choose Not now to cancel before anything is sent. If the check has reached its limit, an excerpt can reach our service, which declines it without passing it to OpenAI, and the app uses its standard suggestions. Only use sermons you have permission to process this way.</td></tr>
+<tr><td>Allowing the online AI check</td><td>Commission Clips through Cloudflare</td><td>Each check confirms your signed app credential and trial status. We receive your network address and store scrambled (hashed) identifiers for your account, network and session, and how many checks were used. Sessions expire within 24 hours and are cleared on later requests. Total cost figures remain. This service does not store sermon text.</td></tr>
+<tr><td>Starting the Windows 0.1.27 trial and counting exports</td><td>Commission Clips through Cloudflare</td><td>The app sends a scrambled computer identifier, a random installation ID and random Short IDs. We store account and trial dates, usage and export records, signed receipts and hashed network identifiers, to run the trial and prevent abuse. Earlier export IDs may be imported so a Short is not counted twice. No media or transcript is sent. These records can remain after you uninstall.</td></tr>
+<tr><td>Opening a YouTube link in Studio (Windows 0.1.27)</td><td>Google / YouTube</td><td>Your browser opens your video in YouTube Studio. You download it there and choose the file yourself.</td></tr>
 <tr><td>Finding Shorts in Windows 0.1.24 with a personal OpenAI key configured</td><td>OpenAI</td><td>When the OPENAI_API_KEY environment variable is set, this version can send transcript excerpts and surrounding context to OpenAI for review. This can incur charges on that OpenAI account. The app does not require a personal key. If you have one configured, avoid running this version with that key available. See <a href="https://developers.openai.com/api/docs/guides/your-data">OpenAI data controls</a>.</td></tr>
-<tr><td>Activating or checking a paid license</td><td>No one yet</td><td>Paid plans are not on sale, so the current app does not contact any store or license service. We will update this policy before that changes.</td></tr>
+<tr><td>Activating or checking a paid license</td><td>No one yet</td><td>Paid plans are not on sale, so the app does not contact any store or paid license service. We will update this policy before that changes.</td></tr>
 <tr><td>First transcription, and optional features that need a model</td><td>huggingface.co</td><td>A request to download that model. No account, no sermon data.</td></tr>
 <tr><td>Using face or hand detection in builds that include MediaPipe</td><td>Google, through MediaPipe Tasks</td><td>MediaPipe can send performance and usage metrics to Google. Google says the input images, videos and audio stay on your computer. See the <a href="https://github.com/google-ai-edge/mediapipe#privacy-notice">MediaPipe privacy notice</a>.</td></tr>
 <tr><td>While the app is open</td><td>Microsoft, through the Edge WebView2 Runtime the app uses to draw its window</td><td>Commission Clips includes Microsoft Defender SmartScreen, which collects and sends information to Microsoft as disclosed in the <a href="https://aka.ms/privacy">Microsoft Privacy Statement</a> and the <a href="https://learn.microsoft.com/en-us/microsoft-edge/privacy-whitepaper#smartscreen">Microsoft Edge Privacy Whitepaper</a>. Microsoft may also receive diagnostic data. Your sermons are not sent.</td></tr>
@@ -51,6 +55,9 @@ keeps its own error logs locally. The bundled tools listed below have separate d
 <tr><td>Posting a Short (only when you press Post or a schedule you set)</td><td>The platform(s) you choose</td><td>The video file, its caption and the settings you picked, uploaded directly from your computer.</td></tr>
 <tr><td>Viewing analytics (optional)</td><td>The connected platforms</td><td>Requests for your posts' statistics (views, likes, comments, shares, followers).</td></tr>
 </tbody></table>
+
+<h2>The online AI check and OpenAI</h2>
+<p>We ask OpenAI not to store the responses. OpenAI may still keep the text and its answers in abuse-monitoring logs for up to 30 days, or longer if the law or safety requires it. See <a href="https://developers.openai.com/api/docs/guides/your-data">OpenAI data controls</a>. Deleting a project on your computer does not erase those records. We never send your Google or YouTube account data to OpenAI.</p>
 
 <h2>Payments</h2>
 <p>Paid plans are not on sale yet, and we do not collect any payment information. Before checkout opens, we will update this policy to name the payment provider and describe what it shares with us.</p>
@@ -80,7 +87,7 @@ at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permi
 <li><strong>Disconnect</strong> an account in Commission Clips (Social → Disconnect): the app deletes that account's token and cached statistics from your computer and asks Google to revoke access (other platforms: revoke in that platform's settings).</li>
 <li>You can also revoke access in the platform's own settings (Google account permissions, TikTok "Manage app permissions", Facebook/Instagram "Apps and websites").</li>
 <li>Disconnect your accounts before you uninstall, so the app can remove its saved sign-ins. Uninstalling does not remove your projects, exported videos or published posts. Delete those yourself.</li>
-<li>Your projects and tokens stay on your computer, so you delete them there. If you email us, we keep that email to help you; ask and we will delete it unless we must keep it by law. Questions or requests: <a href="mailto:support@commissionclips.com">support@commissionclips.com</a>.</li>
+<li>Your projects and tokens stay on your computer, so you delete them there. To ask about or delete trial and usage records on our service, email us. If you email us, we keep that email to help you; ask and we will delete it unless we must keep it by law. Questions or requests: <a href="mailto:support@commissionclips.com">support@commissionclips.com</a>.</li>
 </ul>
 
 <h2>Children</h2>
